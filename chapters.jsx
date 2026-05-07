@@ -11,13 +11,13 @@ const CHAPTERS = [
     timeOfDay: 'morning',
     location: 'Curug, Indonesia',
     summary:
-      'Right after high school, I traded textbooks for a Cessna. Three years of formation flying, instrument navigation, and night cross-countries — earning my CPL/IR with around 200 hours on single-engine.',
+      'Right after high school, I traded textbooks for a Piper. Three years of formation flying in a semi-military environment, instrument navigation, night flight, and cross-countries — earning my CPL/IR with around 200 hours on single-engine.',
     achievements: [
       'Commercial Pilot License with Instrument Rating (CPL/IR)',
       '~200 flight hours, single-engine fixed-wing',
       'Trained in cross-country navigation, instrument approaches, and emergency procedures',
     ],
-    skills: ['Cessna 172', 'IFR / VFR', 'Aviation English (ICAO 4)', 'Crew Resource Management'],
+    skills: ['CPL / IR', 'SE Plane', 'Piper Warrior 3', 'Piper Dakota', 'IFR / VFR', 'Aviation English (ICAO 4)', '815 TOEIC', 'Jungle and Sea Survival'],
     backdrop: 'runway',
   },
   {
@@ -47,13 +47,13 @@ const CHAPTERS = [
     timeOfDay: 'highaltitude',
     location: 'Curug, Indonesia',
     summary:
-      'STPI called: a fully-funded Boeing 737 NG type rating with an airline MoU attached. I left university and stepped into the heaviest simulator I had ever flown. Passed the final check at the end of the year — but the MoU dissolved before it became a job.',
+      'STPI called: a fully-funded Boeing 737 NG type rating and surprisingly with an airline MoU attached. I left university and stepped into the heaviest simulator I had ever flown. Passed the final Indonesia DGCA check at the end of the year — but the MoU dissolved before it became a job.',
     achievements: [
       'Boeing 737 NG type rating (simulator) — passed final check Dec 2018',
       'Government-sponsored program, normally a six-figure investment',
       'Learned to handle high-speed jet ops, automation, and airline SOPs',
     ],
-    skills: ['Boeing 737 NG', 'Airline SOPs', 'Multi-Crew Coordination', 'Automation Management'],
+    skills: ['Boeing 737 NG', 'Airline SOPs', 'Multi-Crew Coordination', 'FFS', '~89 hours'],
     backdrop: 'cockpit',
   },
   {
@@ -65,7 +65,7 @@ const CHAPTERS = [
     timeOfDay: 'goldenhour',
     location: 'Jakarta, Indonesia',
     summary:
-      'Two failed runways at aviation. I closed the cockpit door and committed — full-time, 12 hours a day — to a JavaScript bootcamp. The discipline from flight school turned out to be a superpower in code reviews.',
+      'Two "unknown" runways at aviation. I closed the cockpit door, for a while, and committed — full-time, 12 hours a day — to a JavaScript bootcamp. The discipline from flight school will never leave me.',
     achievements: [
       'Graduated with the Honor Badge — top of cohort',
       'Built full-stack projects in React, Node.js, and PostgreSQL',
